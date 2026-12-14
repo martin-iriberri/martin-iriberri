@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Martín 👋
 
-<!--
-**martin-iriberri/martin-iriberri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at UNMdP (Mar del Plata, Argentina), focused on backend development.
+I like understanding systems end to end and designing clear boundaries between components.
 
-Here are some ideas to get you started:
+## Tech
+- **Languages:** Java, JavaScript, SQL
+- **Backend:** Node.js, Express, MySQL
+- **Tools:** Git, Docker, Maven
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[SampleVault](https://github.com/martin-iriberri/SampleVault)**: sound library web app (Node.js, Express, MySQL). I analyzed it end to end, implemented centralized logout on invalid sessions, and found and fixed a bug in user deletion.
+- **[Nave Interestelar](https://github.com/martin-iriberri/NaveInterestelar)**: turn-based board game in Java. I worked on interface design (ISP), the State pattern and double dispatch.
+
+Both are university group projects.
+
+## Contact
+Looking for a junior or trainee role.
+[LinkedIn](https://www.linkedin.com/in/martin-iriberri/) · martiniriberri01@gmail.com
